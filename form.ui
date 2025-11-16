@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>518</width>
+    <height>445</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>518</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuHalaman_Utama">
+    <property name="title">
+     <string>Halaman Utama</string>
+    </property>
+    <addaction name="actionData_Pengurus"/>
+    <addaction name="actionData_Pembayaran"/>
+    <addaction name="actionData_Penerima"/>
+    <addaction name="actionData_perhitungan_Zakat"/>
+   </widget>
+   <addaction name="menuHalaman_Utama"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionData_Pengurus">
+   <property name="text">
+    <string>Data Pengurus</string>
+   </property>
+  </action>
+  <action name="actionData_Pembayaran">
+   <property name="text">
+    <string>Data Pembayaran</string>
+   </property>
+  </action>
+  <action name="actionData_Penerima">
+   <property name="text">
+    <string>Data Penerima Zakat</string>
+   </property>
+  </action>
+  <action name="actionData_perhitungan_Zakat">
+   <property name="text">
+    <string>Data perhitungan Zakat</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
